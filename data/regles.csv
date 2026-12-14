@@ -1,0 +1,4 @@
+type,delai_heures,champ_requis
+Facture,24,cle_fournisseur
+Avoir,36,montant_ht
+Contrat,48,cle_fournisseur

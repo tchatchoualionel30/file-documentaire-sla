@@ -1,0 +1,31 @@
+﻿doc_id;type;canal;recu_le;cle_fournisseur;montant_ht;equipe;delai_heures;etat;echeance;defaut;derniere_action;ouvert;hors_delai;heures;action
+D-043;Facture;Portail;2026-11-05 09:05:00;;374,24;Achats;24;En contrôle;2026-11-06 09:05:00;Référence manquante;2026-11-05 09:35:00;1;1;614,92;À corriger
+D-269;Facture;Dépôt;2026-11-27 06:02:00;F-24;2101,84;Achats;24;En contrôle;2026-11-28 06:02:00;;2026-11-27 06:32:00;1;1;89,97;Relancer
+D-268;Contrat;Courriel;2026-11-27 06:01:00;F-24;1965,42;Contrats;48;En attente;2026-11-29 06:01:00;;2026-11-27 06:31:00;1;1;89,98;Relancer
+D-270;Contrat;Portail;2026-11-27 06:03:00;F-02;990,42;Contrats;48;En contrôle;2026-11-29 06:03:00;;2026-11-27 06:33:00;1;1;89,95;Relancer
+D-271;Contrat;Dépôt;2026-11-27 06:04:00;F-08;1387,46;Contrats;48;En contrôle;2026-11-29 06:04:00;;2026-11-27 06:34:00;1;1;89,93;Relancer
+D-272;Contrat;Dépôt;2026-11-27 06:05:00;F-19;2590,3;Contrats;48;En attente;2026-11-29 06:05:00;;2026-11-27 06:35:00;1;1;89,92;Relancer
+D-286;Facture;Dépôt;2026-11-30 02:02:00;F-50;1402,55;Achats;24;En contrôle;2026-12-01 02:02:00;;2026-11-30 02:32:00;1;0;21,97;Vérifier
+D-282;Facture;Dépôt;2026-11-30 05:20:00;F-15;1829,15;Achats;24;En contrôle;2026-12-01 05:20:00;;2026-11-30 05:50:00;1;0;18,67;Vérifier
+D-295;Facture;Dépôt;2026-11-30 05:31:00;F-30;2629,93;Achats;24;En contrôle;2026-12-01 05:31:00;;2026-11-30 06:01:00;1;0;18,48;Vérifier
+D-283;Facture;Dépôt;2026-11-30 08:12:00;F-36;1453,91;Achats;24;En contrôle;2026-12-01 08:12:00;;2026-11-30 08:42:00;1;0;15,8;Vérifier
+D-279;Facture;Portail;2026-11-30 10:41:00;F-29;2457,3;Achats;24;En contrôle;2026-12-01 10:41:00;;2026-11-30 11:11:00;1;0;13,32;Vérifier
+D-296;Avoir;Courriel;2026-11-30 00:05:00;F-33;2412,2;Comptabilité;36;En attente;2026-12-01 12:05:00;;2026-11-30 00:35:00;1;0;23,92;Demander la pièce
+D-299;Facture;Courriel;2026-11-30 13:08:00;F-47;1932,72;Achats;24;En contrôle;2026-12-01 13:08:00;;2026-11-30 13:38:00;1;0;10,87;Vérifier
+D-300;Avoir;Portail;2026-11-30 01:25:00;F-37;2960,53;Comptabilité;36;En attente;2026-12-01 13:25:00;;2026-11-30 01:55:00;1;0;22,58;Demander la pièce
+D-289;Avoir;Portail;2026-11-30 02:44:00;F-11;2319,79;Comptabilité;36;En contrôle;2026-12-01 14:44:00;;2026-11-30 03:14:00;1;0;21,27;Vérifier
+D-280;Facture;Dépôt;2026-11-30 17:40:00;F-12;691,5;Achats;24;En attente;2026-12-01 17:40:00;;2026-11-30 18:10:00;1;0;6,33;Demander la pièce
+D-297;Facture;Portail;2026-11-30 18:22:00;F-04;1490,11;Achats;24;En contrôle;2026-12-01 18:22:00;;2026-11-30 18:52:00;1;0;5,63;Vérifier
+D-281;Contrat;Portail;2026-11-30 01:53:00;F-34;817,24;Contrats;48;En contrôle;2026-12-02 01:53:00;;2026-11-30 02:23:00;1;0;22,12;Vérifier
+D-290;Avoir;Courriel;2026-11-30 14:13:00;F-39;768,23;Comptabilité;36;En contrôle;2026-12-02 02:13:00;;2026-11-30 14:43:00;1;0;9,78;Vérifier
+D-293;Avoir;Portail;2026-11-30 14:15:00;F-07;280,31;Comptabilité;36;En contrôle;2026-12-02 02:15:00;;2026-11-30 14:45:00;1;0;9,75;Vérifier
+D-277;Contrat;Portail;2026-11-30 04:39:00;F-05;1636,57;Contrats;48;En contrôle;2026-12-02 04:39:00;;2026-11-30 05:09:00;1;0;19,35;Vérifier
+D-294;Avoir;Portail;2026-11-30 19:26:00;F-11;1731,7;Comptabilité;36;En contrôle;2026-12-02 07:26:00;;2026-11-30 19:56:00;1;0;4,57;Vérifier
+D-288;Contrat;Portail;2026-11-30 09:30:00;F-44;2144,09;Contrats;48;En attente;2026-12-02 09:30:00;;2026-11-30 10:00:00;1;0;14,5;Demander la pièce
+D-284;Contrat;Dépôt;2026-11-30 09:39:00;F-06;2649,93;Contrats;48;En attente;2026-12-02 09:39:00;;2026-11-30 10:09:00;1;0;14,35;Demander la pièce
+D-291;Contrat;Courriel;2026-11-30 10:46:00;F-26;700,59;Contrats;48;En contrôle;2026-12-02 10:46:00;;2026-11-30 11:16:00;1;0;13,23;Vérifier
+D-287;Contrat;Dépôt;2026-11-30 13:39:00;F-02;2626,15;Contrats;48;En contrôle;2026-12-02 13:39:00;;2026-11-30 14:09:00;1;0;10,35;Vérifier
+D-278;Contrat;Courriel;2026-11-30 15:33:00;F-50;2161,61;Contrats;48;En contrôle;2026-12-02 15:33:00;;2026-11-30 16:03:00;1;0;8,45;Vérifier
+D-292;Contrat;Courriel;2026-11-30 17:06:00;F-16;2460,65;Contrats;48;En attente;2026-12-02 17:06:00;;2026-11-30 17:36:00;1;0;6,9;Demander la pièce
+D-285;Contrat;Portail;2026-11-30 18:09:00;F-43;1785,09;Contrats;48;En contrôle;2026-12-02 18:09:00;;2026-11-30 18:39:00;1;0;5,85;Vérifier
+D-298;Contrat;Courriel;2026-11-30 20:43:00;F-19;2828,8;Contrats;48;En contrôle;2026-12-02 20:43:00;;2026-11-30 21:13:00;1;0;3,28;Vérifier
